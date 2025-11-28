@@ -9,7 +9,7 @@ Build a custom Tailscale deb package with the new dedicated logging feature from
 
 ### 1.1 Create Ubuntu 24.04 Container
 ```bash
-podman run -it --name tailscale-builder ubuntu:24.04 bash
+podman run -it --name tailscale-builder docker.io/library/ubuntu:24.04 bash
 ```
 
 ### 1.2 Install Build Dependencies
